@@ -1,0 +1,145 @@
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wycieczka do Amsterdamu</title>
+    <style>
+        body {
+            background-color: #e0f0ff;
+            font-family: Arial, sans-serif;
+            color: #333;
+            padding: 20px;
+        }
+        header {
+            text-justify: center;
+            width: auto;
+            height: 150px;
+            text-align: center;
+            margin-bottom: 30px;
+            background-image: url('https://a.travel-assets.com/findyours-php/viewfinder/images/res70/504000/504270-north-holland.jpg');
+            background-position: center;
+        }
+        h1 {
+            color: #ffffff;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #00509e;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #003f6b;
+        }
+        .radio-group label, .checkbox-group label {
+            font-weight: normal;
+            margin-right: 15px;
+        }
+        .radio-group > .group-label,
+        .checkbox-group > .group-label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+        input[type="radio"], input[type="checkbox"] {
+            margin-right: 6px;
+            vertical-align: middle;
+        }
+        .attraction-img {
+            width: 350px;    
+            height: auto;     
+            display: block;   
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <br>
+        <h1>Wycieczka do Amsterdamu
+                <img src="https://img.freepik.com/darmowe-zdjecie/flaga-niderlandow_1401-183.jpg" alt="Flaga Amsterdamu" style="width:100px; height:auto; vertical-align:middle; margin-left:10px;">
+        </h1>
+    </header>
+
+    <section>
+        <h2>Zapisz się na wycieczkę!</h2>
+        <form>
+            <label>Imię:</label>
+            <input type="text" name="first-name" required>
+
+            <label>Nazwisko:</label>
+            <input type="text" name="last-name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Numer telefonu:</label>
+            <input type="tel" name="phone" required>
+
+            <label>Data urodzenia:</label>
+            <input type="date" name="birthdate" required>
+
+            <label>Adres zamieszkania (Miasto, Kod pocztowy, Ulica, nr domu/mieszkania):</label>
+            <input type="text" name="address" required>
+
+            <label>Kraj:</label>
+            <select name="country" required>
+                <option value="">--Wybierz kraj--</option>
+                <option>Polska</option>
+                <option>Niemcy</option>
+                <option>Francja</option>
+                <option>Wielka Brytania</option>
+            </select>
+
+            <div class="radio-group">
+                <span class="group-label">Płeć:</span>
+                <label><input type="radio" name="gender" value="Mężczyzna" required>Mężczyzna</label>
+                <label><input type="radio" name="gender" value="Kobieta"> Kobieta</label>
+                <label><input type="radio" name="gender" value="Inna"> Inna</label>
+            </div>
+
+            <div class="checkbox-group">
+                <span class="group-label">Atrakcje, które chcesz zobaczyć:</span>
+                <label><input type="checkbox" name="attractions" value="Muzeum Van Gogha"> Muzeum Van Gogha
+                     <img src="https://aws-tiqets-cdn.imgix.net/images/content/d01f0b8405794a388628a1f8b5fa0da9.jpeg?auto=format%2Ccompress&fit=crop&ixlib=python-4.0.0&q=70" alt="Muzeum Van Gogha" class="attraction-img">
+                </label>
+                <label><input type="checkbox" name="attractions" value="Rijksmuseum"> Rijksmuseum
+                     <img src="https://www.rijksmuseum.nl/assets/fdd2733b-030d-46be-ac53-932f3b719e77?w=1920&h=1080&fx=3333&fy=2025&c=c454422478deb97d5028ef15fe8ee1444efc831752f549ed9579f8f86f2b6708" alt="Muzeum Van Gogha" class="attraction-img">
+                </label>
+                <label><input type="checkbox" name="attractions" value="Rejs po kanałach"> Rejs po kanałach Amsterdamu\
+                     <img src="https://www.holandia.pl/pliki/Gallery/32_5.jpg" alt="Muzeum Van Gogha" class="attraction-img">
+                </label>
+                <label><input type="checkbox" name="attractions" value="Pałac Królewski"> Pałac Królewski
+                     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Palacio_Real%2C_%C3%81msterdam%2C_Pa%C3%ADses_Bajos%2C_2016-05-30%2C_DD_07-09_HDR.jpg/2560px-Palacio_Real%2C_%C3%81msterdam%2C_Pa%C3%ADses_Bajos%2C_2016-05-30%2C_DD_07-09_HDR.jpg" alt="Muzeum Van Gogha" class="attraction-img">
+                </label>
+                <label><input type="checkbox" name="attractions" value="Ogród Botaniczny"> Ogród Botaniczny
+                     <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/HortusBrugOost.jpg" alt="Muzeum Van Gogha" class="attraction-img">
+                </label>
+                <label><input type="checkbox" name="attractions" value="Dom Anny Frank"> Dom Anny Frank
+                     <img src="https://img1.advisor.travel/1200x630px-Anne_Frank_House_27.jpg" alt="Muzeum Van Gogha" class="attraction-img">
+                </label>
+            </div>
+
+            <button type="submit">Wyślij</button>
+            <button type="reset">Resetuj</button>
+        </form>
+    </section>
+</body>
+</html>
+
